@@ -315,11 +315,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                         <?php if (isset($errors['faculty'])): ?><span class="error-text">⚠️ <?php echo $errors['faculty']; ?></span><?php endif; ?>
                     </div>
 
-                    <div>
-                        lab
-
-
-                    </div>
+                    
 
                     <div class="form-group">
                         <label for="department">Department *</label>
