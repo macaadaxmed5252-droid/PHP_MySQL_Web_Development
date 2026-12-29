@@ -1,6 +1,6 @@
 <?php
 
-$conn = new mysqli ("localhost", "root", "", "ca232");
+$conn = new mysqli ("localhost", "root", "", "just");
 
 if ($conn->connect_error) {
     die("Connection Error!");
